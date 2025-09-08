@@ -1,0 +1,11 @@
+h1{
+    width: 100%;
+}
+
+.InfoBox{
+    text-align: center;
+     display: flex;
+     flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
