@@ -1,12 +1,38 @@
-# React + Vite
+# Weather App 🌤️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Weather Application built with **React**, **Material-UI (MUI)**, and **Vite** that allows users to check the current weather in any city using the OpenWeatherMap API.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- Search for any city worldwide 🌍
+- Displays:
+  - Temperature (current, min, max) 🌡️
+  - Humidity 💧
+  - Weather description ☁️
+- Responsive UI with Material-UI components
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Sakshi330g/Weather-App.git
+
+2. Navigate into the project directory:
+cd Weather-App
+
+3.Install dependencies:
+npm install
+
+4.Create a .env file in the root of the project and add your OpenWeatherMap API key:
+VITE_API_KEY=your_api_key_here
+
+5.Start the development server:
+npm run dev
+
